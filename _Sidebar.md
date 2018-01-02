@@ -8,6 +8,7 @@
    - [DROP Transaction Cost Analytics Library](https://lakshmidrip.github.io/DROP/TransactionCostLibrary.html)
  * [DROP Numerical Optimizer Module](https://lakshmidrip.github.io/DROP/NumericalOptimizerModule.html)
  * [DROP Statistical Learning Module](https://lakshmidrip.github.io/DROP/StatisticalLearningModule.html)
+
 [DROP Docs Home](https://github.com/lakshmiDRIP/DROP/tree/master/Docs/Internal)
  * [DROP Asset Allocation](https://github.com/lakshmiDRIP/DROP/tree/master/Docs/Internal/AssetAllocation)
  * [DROP Asset Backed](https://github.com/lakshmiDRIP/DROP/tree/master/Docs/Internal/AssetBacked)
