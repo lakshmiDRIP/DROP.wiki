@@ -1,6 +1,6 @@
 # DROP
 
-**v3.54**  *15 June 2018*
+**v3.56**  *21 June 2018*
 
 <p align="center"><img src="https://github.com/lakshmiDRIP/DROP/blob/master/DRIP_Logo.gif?raw=true" width="100"></p>
 
@@ -27,6 +27,10 @@ DROP is composed of four main modules.
 [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/lakshmiDRIP/DROP.svg)](http://isitmaintained.com/project/lakshmiDRIP/DROP "Average time to resolve an issue")   [![Percentage of issues still open](http://isitmaintained.com/badge/open/lakshmiDRIP/DROP.svg)](http://isitmaintained.com/project/lakshmiDRIP/DROP "Percentage of issues still open")
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+
+## Module Sub-Projects
+
+ [**Analytics**](https://github.com/lakshmiDRIP/DROP/issues?q=is%3Aopen+is%3Aissue+label%3Aanalytics)   |   [**Asset Backed**](https://github.com/lakshmiDRIP/DROP/issues?q=is%3Aopen+is%3Aissue+label%3A%22asset+backed%22)   |   [**Dynamics**](https://github.com/lakshmiDRIP/DROP/issues?q=is%3Aopen+is%3Aissue+label%3Adynamics)   |   [**Execution**](https://github.com/lakshmiDRIP/DROP/issues?q=is%3Aopen+is%3Aissue+label%3Aexecution)
 
 ## Installation
 
